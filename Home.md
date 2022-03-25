@@ -1,3 +1,39 @@
 Welcome to the gEAR wiki!
-![DraftUploadFlowchart](https://user-images.githubusercontent.com/28451557/160126504-97de375d-cdf7-48f6-aa22-b9b0fd28e1e0.png)
+---
+title: Data upload to gEAR
 
+---
+
+
+The gene Expression Analysis Resource platform currently supports the upload of:
+
+ * Epigenetic data
+ * Bulk RNASeq data
+ * Single-Cell Sequencing data
+
+
+
+
+
+
+To assist users with uploading their data, we maintain documentation for 
+uploading data from several different starting formats. To find the documentation 
+best suited for your upload needs, please see the flowchart and links below.
+
+![](Images/DraftUploadFlowchart.png)
+
+
+## Epigenetic data (Epiviz)
+ * [Overview of uploading epigenetic data to gEAR](https://docs.google.com/presentation/d/1Iw_gmWd0hzefiK2Nt0A-oWaeak4TGR7y/edit#slide=id.p1)
+ * Converting data into Bigwig/BigBed files
+ * Curating Epigenetic displays
+
+
+## Bulk RNAseq data
+
+ * [Example upload files](https://drive.google.com/drive/folders/1OYZ7-FjgTBwNrZDqBI3dAA7bv8QmwFE-?usp=sharing)
+
+## Single Cell RNAseq
+ * Example files
+     * [Processed scRNA files](https://drive.google.com/drive/folders/1LHhhCIV5LmYspjfHccYr-gD1kW-bswut?usp=sharing)
+     * [Raw scRNA matrix](https://drive.google.com/drive/folders/1c6pjqj-oruNeSsYDoZtJbZv-nEmF0bcT?usp=sharing)
