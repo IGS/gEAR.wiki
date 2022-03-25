@@ -20,7 +20,8 @@ To assist users with uploading their data, we maintain documentation for
 uploading data from several different starting formats. To find the documentation 
 best suited for your upload needs, please see the flowchart and links below.
 
-![](Images/DraftUploadFlowchart.png)
+
+![DraftUploadFlowchart](https://user-images.githubusercontent.com/28451557/160127769-4d10f295-bf37-40c9-947d-ed5b9a405587.png)
 
 
 ## Epigenetic data (Epiviz)
