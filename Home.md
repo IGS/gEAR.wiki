@@ -1,19 +1,10 @@
 Welcome to the gEAR wiki!
----
-title: Data upload to gEAR
-
----
-
 
 The gene Expression Analysis Resource platform currently supports the upload of:
 
  * Epigenetic data
  * Bulk RNASeq data
  * Single-Cell Sequencing data
-
-
-
-
 
 
 To assist users with uploading their data, we maintain documentation for 
