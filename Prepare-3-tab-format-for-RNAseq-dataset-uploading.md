@@ -9,7 +9,7 @@
 		rownames(count) = count$gene
 
 
-2. generate the observation file##################
+2. generate the observation file
 
 
 		options(repr.matrix.max.rows=50, repr.matrix.max.cols=200)
@@ -31,7 +31,7 @@
 
 
 
-3. annotaiton. check whether there is ensemble in the count file
+3. annotation. check whether there is ensemble in the count file
 
 			temp=count[grepl("ENS",count[,1]),]
 			
