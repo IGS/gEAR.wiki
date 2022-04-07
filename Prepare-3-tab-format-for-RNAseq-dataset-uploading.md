@@ -42,7 +42,7 @@
   			print('Error: no ensemble detected')}
 
 
- Here we are using the mouse annotation database
+ Here we are using the mouse annotation database, if you wish to use a different database run listDatasets(mart) to get a full list of available annotations. 
 	
 			mart = useMart( 'ensembl' )
 			datasets <- listDatasets(mart)
