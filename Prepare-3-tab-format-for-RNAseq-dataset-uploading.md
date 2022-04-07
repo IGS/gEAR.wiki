@@ -44,7 +44,8 @@
 
  Here we are using the mouse annotation database, if you wish to use a different database run listDatasets(mart) to get a full list of available annotations. 
 	
-			mart = useMart( 'ensembl' )
+			library(biomaRT)
+                        mart = useMart( 'ensembl' )
 			datasets <- listDatasets(mart)
 			mart = useDataset( 'mmusculus_gene_ensembl' , mart = mart )
 			ensembl = getBM( attributes = c('ensembl_gene_id','external_gene_name') , mart=mart)
