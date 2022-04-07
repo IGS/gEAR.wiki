@@ -22,11 +22,13 @@ best suited for your upload needs, please see the flowchart and links below.
 
 
 ## Bulk RNAseq data
-
- * [Example upload files](https://drive.google.com/drive/folders/1OYZ7-FjgTBwNrZDqBI3dAA7bv8QmwFE-?usp=sharing)
+ * [Preparing bulk RNAseq data (code)](https://github.com/IGS/gEAR/wiki/Prepare-3-tab-format-for-RNAseq-dataset-uploading)
+ * [Preparing bulk RNAseq data (slides)
+     * [Example upload files](https://drive.google.com/drive/folders/1OYZ7-FjgTBwNrZDqBI3dAA7bv8QmwFE-?usp=sharing)
 
 ## Single Cell RNAseq
- * [Upload Instructions](https://github.com/IGS/gEAR/wiki/Uploading-Single-Cell-Sequencing-data)
+ * [Preparing single cell data (code)](https://github.com/IGS/gEAR/wiki/Uploading-Single-Cell-Sequencing-data)
+ * [Preparing single cell data (slides)
  * Example files
      * [Processed scRNA files](https://drive.google.com/drive/folders/1LHhhCIV5LmYspjfHccYr-gD1kW-bswut?usp=sharing)
      * [Raw scRNA matrix](https://drive.google.com/drive/folders/1c6pjqj-oruNeSsYDoZtJbZv-nEmF0bcT?usp=sharing)
