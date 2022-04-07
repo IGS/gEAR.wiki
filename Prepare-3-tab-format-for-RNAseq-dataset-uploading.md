@@ -17,7 +17,7 @@
 		meta = read.delim("phenotype.txt")
 
 
-			#re-name the columns
+			#re-name the columns, change gender to your variable of interest 
 			names(obs) = c("observations","genotype", "gender")
 
 
