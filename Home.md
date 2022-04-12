@@ -9,7 +9,7 @@ The gene Expression Analysis Resource platform currently supports the upload of:
 
 To assist users with uploading their data, we maintain documentation for 
 uploading data from several different starting formats including programmatically generated files or through Excel. To find the documentation 
-best suited for your upload needs, please see the links below. If you have any questions, or would like assistance for uploading contact the curator team.
+best suited for your upload needs, please see the links below. If you have any questions, or would like assistance for uploading contact the curator team [(Contact us)](https://umgear.org/contact.html).
 
 ## Bulk RNAseq data
  * [Preparing bulk RNAseq data using code (slides)](https://docs.google.com/presentation/d/1lYbgACVi-931EHTGNIw1bSZWIIUBcg3o/edit?usp=sharing&ouid=102015920709954238045&rtpof=true&sd=true)
