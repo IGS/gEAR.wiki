@@ -38,3 +38,8 @@ best suited for your upload needs, please see the flowchart and links below.
      * [Raw scRNA matrix](https://drive.google.com/drive/folders/1c6pjqj-oruNeSsYDoZtJbZv-nEmF0bcT?usp=sharing)
 ## Microarray data
  * [Prepare GEO microarray data for upload](https://github.com/songeric1107/Host_data_on_gEAR/blob/225e61631db4f0a60acb3abdb90ba55ace814e87/script/GEO_microarray_data_to_gEAR.R)
+
+## Epigenetic data (Epiviz)
+ * [Uploading epigenetic data to gEAR (slides)](https://docs.google.com/presentation/d/1T9pusgKx4bgR_pf0DTKQfnmpmfxF0KbR/edit?usp=sharing&ouid=102015920709954238045&rtpof=true&sd=true)
+     * [Preparing BigWig/BigBed files from narrow peak files (code)](https://github.com/songeric1107/Host_data_on_gEAR/blob/225e61631db4f0a60acb3abdb90ba55ace814e87/script/epiviz_data_prep.md)
+
