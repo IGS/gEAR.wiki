@@ -10,17 +10,7 @@ The gene Expression Analysis Resource platform currently supports the upload of:
 
 To assist users with uploading their data, we maintain documentation for 
 uploading data from several different starting formats. To find the documentation 
-best suited for your upload needs, please see the flowchart and links below.
-
-
-![DraftUploadFlowchart](https://user-images.githubusercontent.com/28451557/160127769-4d10f295-bf37-40c9-947d-ed5b9a405587.png)
-
-
-## Epigenetic data (Epiviz)
- * [Uploading epigenetic data to gEAR (slides)](https://docs.google.com/presentation/d/1T9pusgKx4bgR_pf0DTKQfnmpmfxF0KbR/edit?usp=sharing&ouid=102015920709954238045&rtpof=true&sd=true)
-     * [Preparing BigWig/BigBed files from narrow peak files (code)](https://github.com/songeric1107/Host_data_on_gEAR/blob/225e61631db4f0a60acb3abdb90ba55ace814e87/script/epiviz_data_prep.md)
-
-
+best suited for your upload needs, please see the links below. If you have any questions please contact the curator team.
 
 ## Bulk RNAseq data
  * [Preparing bulk RNAseq data using code (slides)](https://docs.google.com/presentation/d/1lYbgACVi-931EHTGNIw1bSZWIIUBcg3o/edit?usp=sharing&ouid=102015920709954238045&rtpof=true&sd=true)
