@@ -17,20 +17,22 @@ best suited for your upload needs, please see the flowchart and links below.
 
 
 ## Epigenetic data (Epiviz)
- * [Uploading epigenetic data to gEAR (slides)](https://docs.google.com/presentation/d/1Iw_gmWd0hzefiK2Nt0A-oWaeak4TGR7y/edit#slide=id.p1)
- * [Preparing BigWig/BigBed files from narrow peak files](https://github.com/songeric1107/Host_data_on_gEAR/blob/225e61631db4f0a60acb3abdb90ba55ace814e87/script/epiviz_data_prep.md)
- * Curating Epigenetic displays
+ * [Uploading epigenetic data to gEAR (slides)](https://docs.google.com/presentation/d/1T9pusgKx4bgR_pf0DTKQfnmpmfxF0KbR/edit?usp=sharing&ouid=102015920709954238045&rtpof=true&sd=true)
+     * [Preparing BigWig/BigBed files from narrow peak files (code)](https://github.com/songeric1107/Host_data_on_gEAR/blob/225e61631db4f0a60acb3abdb90ba55ace814e87/script/epiviz_data_prep.md)
+
 
 
 ## Bulk RNAseq data
- * [Preparing bulk RNAseq data (code)](https://github.com/IGS/gEAR/wiki/Prepare-3-tab-format-for-RNAseq-dataset-uploading)
- * [Prepare from Recount 3 data(code)](https://github.com/songeric1107/Host_data_on_gEAR/blob/225e61631db4f0a60acb3abdb90ba55ace814e87/script/prepare_from_recount3.md)
- * [Preparing bulk RNAseq data (slides)
-     * [Example upload files](https://drive.google.com/drive/folders/1OYZ7-FjgTBwNrZDqBI3dAA7bv8QmwFE-?usp=sharing)
+ * [Preparing bulk RNAseq data using code (slides)](https://docs.google.com/presentation/d/1lYbgACVi-931EHTGNIw1bSZWIIUBcg3o/edit?usp=sharing&ouid=102015920709954238045&rtpof=true&sd=true)
+     * [Preparing bulk RNAseq data (code)](https://github.com/IGS/gEAR/wiki/Prepare-3-tab-format-for-RNAseq-dataset-uploading)
+     * [Prepare from Recount 3 data(code)](https://github.com/songeric1107/Host_data_on_gEAR/blob/225e61631db4f0a60acb3abdb90ba55ace814e87/script/prepare_from_recount3.md)
+ * [Preparing bulk RNAseq data via Excel (slides)](https://docs.google.com/presentation/d/1lU7wqWmeW907GBGfK0oBi06hcrvra-PY/edit?usp=sharing&ouid=102015920709954238045&rtpof=true&sd=true) 
+ * [Example upload files](https://drive.google.com/drive/folders/1OYZ7-FjgTBwNrZDqBI3dAA7bv8QmwFE-?usp=sharing)
 
 ## Single Cell RNAseq
- * [Preparing single cell data (code)](https://github.com/IGS/gEAR/wiki/Uploading-Single-Cell-Sequencing-data)
- * [Preparing single cell data (slides)
+ * [Preparing single cell data via code (slides)](https://docs.google.com/presentation/d/1_YlLlQCXobkfjtIQddSZBuOo8iz3Tgnf/edit?usp=sharing&ouid=102015920709954238045&rtpof=true&sd=true)
+     * [Code for preparing single cell data](https://github.com/IGS/gEAR/wiki/Uploading-Single-Cell-Sequencing-data)
+ * [Preparing single cell data via Excel (slides)](https://docs.google.com/presentation/d/1ptk78OJAQJnyRKe3Gkejqa43Vh-cP21h/edit?usp=sharing&ouid=102015920709954238045&rtpof=true&sd=true)
  * Example files
      * [Processed scRNA files](https://drive.google.com/drive/folders/1LHhhCIV5LmYspjfHccYr-gD1kW-bswut?usp=sharing)
      * [Raw scRNA matrix](https://drive.google.com/drive/folders/1c6pjqj-oruNeSsYDoZtJbZv-nEmF0bcT?usp=sharing)
