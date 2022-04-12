@@ -1,21 +1,19 @@
-Welcome to the gEAR wiki!
 
 The gene Expression Analysis Resource platform currently supports the upload of:
 
- * Epigenetic data
  * Bulk RNASeq data
  * Single-Cell Sequencing data
  * Microarray data
-
+ * Epigenetic data
 
 To assist users with uploading their data, we maintain documentation for 
-uploading data from several different starting formats. To find the documentation 
-best suited for your upload needs, please see the links below. If you have any questions please contact the curator team.
+uploading data from several different starting formats including programmatically generated files or through Excel. To find the documentation 
+best suited for your upload needs, please see the links below. If you have any questions, or would like assistance for uploading contact the curator team.
 
 ## Bulk RNAseq data
  * [Preparing bulk RNAseq data using code (slides)](https://docs.google.com/presentation/d/1lYbgACVi-931EHTGNIw1bSZWIIUBcg3o/edit?usp=sharing&ouid=102015920709954238045&rtpof=true&sd=true)
      * [Preparing bulk RNAseq data (code)](https://github.com/IGS/gEAR/wiki/Prepare-3-tab-format-for-RNAseq-dataset-uploading)
-     * [Prepare from Recount 3 data(code)](https://github.com/songeric1107/Host_data_on_gEAR/blob/225e61631db4f0a60acb3abdb90ba55ace814e87/script/prepare_from_recount3.md)
+     * [Preparing RNAseq data from Recount 3 (code)](https://github.com/songeric1107/Host_data_on_gEAR/blob/225e61631db4f0a60acb3abdb90ba55ace814e87/script/prepare_from_recount3.md)
  * [Preparing bulk RNAseq data via Excel (slides)](https://docs.google.com/presentation/d/1lU7wqWmeW907GBGfK0oBi06hcrvra-PY/edit?usp=sharing&ouid=102015920709954238045&rtpof=true&sd=true) 
  * [Example upload files](https://drive.google.com/drive/folders/1OYZ7-FjgTBwNrZDqBI3dAA7bv8QmwFE-?usp=sharing)
 
