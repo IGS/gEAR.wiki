@@ -1,3 +1,4 @@
+# Welcome to the gEAR upload documentation!
 
 The gene Expression Analysis Resource platform currently supports the upload of:
 
