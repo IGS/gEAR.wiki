@@ -1,7 +1,7 @@
 
 
  1. load in count file
-```{
+``` {
 	 countsFileName="count.txt"
  
 		count = read.delim(sep="\t",countsFileName, header=T, check.names=F)
