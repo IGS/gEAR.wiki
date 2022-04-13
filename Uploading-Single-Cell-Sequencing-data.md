@@ -5,19 +5,19 @@
 1.	you can locate the files from the 10x cellranger output folder under raw_feature_bc_matrix folder, there are usually 3 compressed files, barcodes.tsv.gz  features.tsv.gz  matrix.mtx.gz
 
 	There are 3 columns in the features.tsv.gz, please only keep the first 2 columns
-```{bash}
+```r
 
 zcat features.tsv.gz |cut -f1,2 > genes.tsv
 ```
 
 
 	Decompress all the the zip files
-```{bash}
+```r
 gunzip *.gz
 ```
 
  renames features.tsv to genes.tsv:
-```{bash}
+```r
 mv features.tsv genes.tsv
 ```
 
@@ -26,7 +26,7 @@ mv features.tsv genes.tsv
 
 Compress all the files
 ```
-```{bash}
+```r
 tar -cf upload1.tar *.tsv *.mtx (windows)
 
 COPYFILE_DISABLE=1 tar -cf upload1.tar *.tsv *.mtx (mac)
@@ -35,14 +35,14 @@ COPYFILE_DISABLE=1 tar -cf upload1.tar *.tsv *.mtx (mac)
 
 # B. Prepare the files based on seurat processed output (all the command below are R script)
 
-```{r cars}
+```r
 suppressMessages(library("Seurat"));suppressMessages(library(dplyr)); suppressMessages(library(biomaRt))
 
 metadata <- function(object,group){
   meta <- as.data.frame(cbind(row.names(object@meta.data), object@meta.data, Embeddings(object[["umap"]])))
   colnames(meta)[1] <- "observations"
   return(meta)
-}
+
 
 
 expression_matrix <- function(obj,ensembl){
@@ -74,10 +74,10 @@ genes_creation <- function(obj,ensembl){
   return(t4)
   
 }
+```
 
-
-#path to your RDS file of Seurat analysis result
-
+Path to your RDS file of Seurat analysis result
+```r
 path="~/demo.RDS"
 data <- readRDS(path)
 
@@ -92,14 +92,16 @@ obs <- obs %>% group_by(cell_type) %>% mutate(replicate = row_number())
 obs$cluster_label=obs$cell_type
 
 ##if you have the hexcode for each cell type to color, name that column as "cell_type_colors"
+```
 
-## Make sure the cluster names are not in numeric format
-# In order to enable the “primary analysis” function of single cell workbench, one of the column names MUST be in this list. ['cluster', 'cell_type', 'cluster_label', 'subclass_label', 'joint_cluster_round4_annot']. As long as one of the tag is found in this list, the primary analysis will use that tag to display the cluster to compare with.
+Make sure the cluster names are not in numeric format
 
-# Don’t put “,” or “  “ in the column name, otherwise, the multi-genes display function will have problems. 
+In order to enable the “primary analysis” function of single cell workbench, one of the column names MUST be in this list. ['cluster', 'cell_type', 'cluster_label', 'subclass_label', 'joint_cluster_round4_annot']. As long as one of the tag is found in this list, the primary analysis will use that tag to display the cluster to compare with.
 
-####prepare annotation
+Don’t put “,” or “  “ in the column name, otherwise, the multi-genes display function will have problems. 
 
+Prepare annotation
+```r
 mart = useMart( 'ensembl' )
 datasets <- listDatasets(mart)
 mart = useDataset( 'mmusculus_gene_ensembl' , mart = mart )
@@ -112,10 +114,10 @@ names(ensembl)[2] = "gene_symbol"
 names(ensembl) = c("ensembl_ID","gene_symbol")
 ensembl.dedup=ensembl[!duplicated(ensembl$gene_symbol),]
 
+```
 
-
-########create count matrix
-
+Create count matrix
+```r
 count <- expression_matrix(data, ensembl.dedup)
 
 #names(count)=gsub("X","",names(count))
@@ -123,19 +125,20 @@ count <- expression_matrix(data, ensembl.dedup)
 #if the “-“ is changed to “.” by R, using this script to replace “-“ to “.”
 colnames(count)=gsub("[.]","-",colnames(count))
 
+```
 
 
+Create gene matrix
 
-
-###############create gene matrix
+```r
 genes_to_use=genes_creation(data, ensembl.dedup)
 
 write.table(obs, "observations.tab", sep = "\t", quote =  FALSE, row.names = FALSE)
  write.table(genes_to_use, "genes.tab", sep = "\t", quote =  FALSE, row.names = FALSE)
  write.table(count, "expression.tab", sep = "\t", quote =  FALSE, row.names = FALSE, col.names = TRUE)
- 
- ####zip file together for uploading
- 
+ ```
+Zip file together for uploading
+ ```r
  system( 'tar -czvf upload.tar.gz *.tab')
  
 ```
@@ -143,7 +146,7 @@ write.table(obs, "observations.tab", sep = "\t", quote =  FALSE, row.names = FAL
 
 
 
-```{r}
+```r
 
 library(Rtsne);library(SingleCellExperiment);library(CellTrails);library(scuttle)
 BP_Data <- readRDS("example.rds")
