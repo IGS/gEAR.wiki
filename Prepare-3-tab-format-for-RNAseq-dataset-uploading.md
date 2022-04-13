@@ -1,19 +1,19 @@
-
+The following R code goes through preparing a dataset for upload to gEAR using the 3 tab format. If you wish for assistance with the formatting or upload process, please contact our curator team (https://umgear.org/contact.html)
 
  1. load in count file
-``` {
+```r
 	 countsFileName="count.txt"
  
 		count = read.delim(sep="\t",countsFileName, header=T, check.names=F)
 
 		names(count)[1] = "gene"
 		rownames(count) = count$gene
-}
+
 ```
 
 2. generate the observation file
 
-
+```r
 		options(repr.matrix.max.rows=50, repr.matrix.max.cols=200)
 
 		meta = read.delim("phenotype.txt")
@@ -24,17 +24,18 @@
 
 
 #keep replicate name the same
+
 #pipe the dataframe to the group_by function and send output to mutate function to count row numbers and assign them to the variable replicate
 
 		obs <- obs %>% group_by(genotype, gender) %>% mutate(replicate = row_number())
 		obs = data.frame(obs)
 		write.table(obs, file= "observation.tab", sep="\t", row.names=F, quote=F)
-
+```
 
 
 
 3. annotation. check whether there is ensemble in the count file
-
+```r
 			temp=count[grepl("ENS",count[,1]),]
 			
 			if (nrow(temp)>0) {
@@ -42,10 +43,10 @@
 
 					} else {
   			print('Error: no ensemble detected')}
-
+```
 
  Here we are using the mouse annotation database, if you wish to use a different database run listDatasets(mart) to get a full list of available annotations. 
-	
+```r	
 			library(biomaRT)
                         mart = useMart( 'ensembl' )
 			datasets <- listDatasets(mart)
@@ -70,10 +71,10 @@
 			genes_to_use=count.ann[c(2,1)]
 	
 			write.table(genes_to_use,file= "genes.tab", sep="\t", quote=F,row.names=F)
-
+```
 
 if the count file is raw count, basic normalization need to be completed before uploading
-
+```r
 			count_to_norm=count.ann[-c(1:2)]
 
 			row.names(count_to_norm)=count.ann[,1]
@@ -95,8 +96,9 @@ if the count file is raw count, basic normalization need to be completed before 
    	
 		nq=quantile_normalisation(data.frame(cpm))
 		write.table(nq, file=paste(outfile_prefix, "expression.tab", sep = ""), sep="\t", quote=F, row.names=T)
+```
 
-
-####compress files together for uploading
- 
+Compress files together for uploading
+ ```r
  	system( 'tar -czvf upload.tar.gz *.tab')
+```
