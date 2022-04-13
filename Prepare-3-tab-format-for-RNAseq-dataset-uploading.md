@@ -1,13 +1,15 @@
 
 
  1. load in count file
+```{
 	 countsFileName="count.txt"
  
 		count = read.delim(sep="\t",countsFileName, header=T, check.names=F)
 
 		names(count)[1] = "gene"
 		rownames(count) = count$gene
-
+}
+```
 
 2. generate the observation file
 
