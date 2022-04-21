@@ -12,8 +12,6 @@ uploading data from several different starting formats including programmaticall
 best suited for your upload needs, please see the links below. If you have any questions, or would like assistance with uploading please contact the curator team [(Contact us)](https://umgear.org/contact.html).
 
 ## Bulk RNAseq data
-![mermaid-diagram-20220421150737](https://user-images.githubusercontent.com/28451557/164535297-4ad5c2df-671d-4fb7-b33d-009784f9c13f.svg)
-
 
  * [Preparing bulk RNAseq data using code (slides)](https://docs.google.com/presentation/d/1lYbgACVi-931EHTGNIw1bSZWIIUBcg3o/edit?usp=sharing&ouid=102015920709954238045&rtpof=true&sd=true)
      * [Preparing bulk RNAseq data (R code)](https://github.com/IGS/gEAR/wiki/Prepare-3-tab-format-for-RNAseq-dataset-uploading)
@@ -34,4 +32,3 @@ best suited for your upload needs, please see the links below. If you have any q
 ## Epigenetic data (Epiviz)
  * [Uploading epigenetic data to gEAR (slides)](https://docs.google.com/presentation/d/1T9pusgKx4bgR_pf0DTKQfnmpmfxF0KbR/edit?usp=sharing&ouid=102015920709954238045&rtpof=true&sd=true)
      * [Preparing BigWig/BigBed files from narrow peak files (R code)](https://github.com/songeric1107/Host_data_on_gEAR/blob/225e61631db4f0a60acb3abdb90ba55ace814e87/script/epiviz_data_prep.md)
-
