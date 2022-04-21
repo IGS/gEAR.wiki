@@ -12,6 +12,7 @@ uploading data from several different starting formats including programmaticall
 best suited for your upload needs, please see the links below. If you have any questions, or would like assistance with uploading please contact the curator team [(Contact us)](https://umgear.org/contact.html).
 
 ## Bulk RNAseq data
+![mermaid-diagram-20220421150737](https://user-images.githubusercontent.com/28451557/164535297-4ad5c2df-671d-4fb7-b33d-009784f9c13f.svg)
 
 
  * [Preparing bulk RNAseq data using code (slides)](https://docs.google.com/presentation/d/1lYbgACVi-931EHTGNIw1bSZWIIUBcg3o/edit?usp=sharing&ouid=102015920709954238045&rtpof=true&sd=true)
