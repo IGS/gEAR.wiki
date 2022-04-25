@@ -1,4 +1,4 @@
-# Basic Features
+# Getting started
 * [Creating a gEAR account](https://github.com/IGS/gEAR/wiki#creating-a-gear-account)
 * [Searching for genes of interest](https://github.com/IGS/gEAR/wiki#searching-for-genes-of-interest)
 * [Finding datasets](https://github.com/IGS/gEAR/wiki#finding-datasets)
