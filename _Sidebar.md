@@ -1,4 +1,18 @@
- #  [Data upload overview](https://github.com/IGS/gEAR/blob/main/docs/Documentation/UploadingOverview.md)
+# Basic Features
+* [Creating a gEAR account](https://github.com/IGS/gEAR/wiki#creating-a-gear-account)
+* [Searching for genes of interest](https://github.com/IGS/gEAR/wiki#searching-for-genes-of-interest)
+* [Finding datasets](https://github.com/IGS/gEAR/wiki#finding-datasets)
+* [Gene annotations](https://github.com/IGS/gEAR/wiki#gene-annotations)
+* [Viewing dataset information](https://github.com/IGS/gEAR/wiki#viewing-dataset-information)
+* [Profiles](https://github.com/IGS/gEAR/wiki#profiles)
+# Analysis tools
+* [RNA-seq comparison tool](https://github.com/IGS/gEAR/wiki#comparison-tool)
+* [Single Cell Workbench](https://github.com/IGS/gEAR/wiki#single-cell-workbench)
+* [Multigene curator](https://github.com/IGS/gEAR/wiki#multigene-curator)
+# Data upload
+* [Data upload overview](https://github.com/IGS/gEAR/blob/main/docs/Documentation/UploadingOverview.md)
 * [Bulk RNAseq data](https://github.com/IGS/gEAR/blob/main/docs/Documentation/UploadingOverview.md#bulk-rnaseq-data)
 * [Single Cell data](https://github.com/IGS/gEAR/blob/main/docs/Documentation/UploadingOverview.md#single-cell-rnaseq)
 * [Epigenetic data](https://github.com/IGS/gEAR/blob/main/docs/Documentation/UploadingOverview.md#epigenetic-data-epiviz)
+# Data curation:
+* [Curation overview](https://github.com/IGS/gEAR/wiki#data-curation)
