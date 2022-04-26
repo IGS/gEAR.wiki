@@ -98,11 +98,27 @@ gEAR incorporates several tools for analyzing data with the goal of improving th
 <img width="700" alt="Screen Shot 2022-04-25 at 2 20 00 PM" src="https://user-images.githubusercontent.com/28451557/165150136-7ed4a9a1-3171-443f-bd3d-970ce243a26f.png">
 
 ## Comparison tool:
-The comparison tool is designed for comparing differences in gene expression (e.g. bulk RNAseq) between groups of samples and testing for statistical differences in expression between groups (Note: If the dataset does not have replicates, statistical tests will be unavailable. For more in depth instruction of how to use this tool, see the instructions on the tool page ([Link](https://umgear.org/compare_datasets.html)) or a detailed walkthrough here (TO ADD WALKTHROUGH). 
+The comparison tool is designed for comparing differences in gene expression (e.g. bulk RNAseq) between two groups of samples and testing for statistical differences in expression (Note: If the dataset does not have replicates, statistical tests will be unavailable. For more in depth instruction of how to use this tool, see the instructions on the tool page ([Link](https://umgear.org/compare_datasets.html)).
+
+To get started with the RNAseq comparison tool, select the dataset you wish to use in the dropdown menu and the condition you would like to compare on your x and y axis. Groups can be included or excluded from the analysis using the dropdown and toggle menus. After clicking the plot button, you will notice that genes less than 2 fold change are omitted from the plot (to increase plotting speed), this setting can be changed by increasing or decreasing the fold change cutoff option. Similarly there options for colorizing or only including genes on the plot which reach a set threshold for significance between groups. 
+
+<img width="1594" alt="Screen Shot 2022-04-26 at 2 41 17 PM" src="https://user-images.githubusercontent.com/28451557/165370187-adefa082-acc8-4ab3-8f2a-07ba2b4a2815.png">
+
+
 
 ## Single Cell Workbench:
-The workbench for single cell RNAseq (scRNAseq) is designed to allow biologists meaningful access to single cell data, even with limited informatics training. The workbench begins by selecting a dataset for analysis, and then offers analysis tools following several standard pre-processing steps. It was designed to mimic the workflow of a standardized Seurat pipeline. For more in depth instruction of how to use this tool, see the instructions on the tool page ([Link](https://umgear.org/analyze_dataset.html)) or a detailed walkthrough here (TO ADD WALKTHROUGH). 
+The workbench for single cell RNAseq (scRNAseq) is designed to allow biologists meaningful access to single cell data, even with limited informatics training. The workbench begins by selecting a dataset for analysis, and then offers analysis tools following several standard pre-processing steps. It was designed to mimic the workflow of a standardized Seurat pipeline. For more in depth instruction of how to use this tool, see the instructions on the tool page ([Link](https://umgear.org/analyze_dataset.html)). 
+
+After opening the single cell workbench and choosing a dataset, there will be a choice whether to conduct a new analysis or start from a stored analysis. Stored analysis starts with precomputed results, either uploaded by the dataset owner or from an analysis already conducted and saved on the gEAR platform.
+
+To start at the beginning of the single cell processing steps (i.e. without using a stored analysis), first pick initial filtering criteria to apply to the data. Next, choose 'Apply filter' before moving to the next step. To advance between steps, use the toggle buttons on the left side of the page. In each step of the pipeline, there are general recommendations for criteria to select but these can be changed to better fit your dataset or question. 
+
+
+<img width="700" alt="Screen Shot 2022-04-26 at 2 10 37 PM" src="https://user-images.githubusercontent.com/28451557/165365092-1b526fe0-d173-4882-8d6c-f72378756a93.png">
+
 ## Multigene curator:
+
+
 The multigene curator [Link](https://umgear.org/multigene_curator.html) allows for the creation of displays and plots involving more than one gene (e.g. heatmaps, volcano plots, quadrant plots, etc). 
 
 ### Steps to create a multigene display
