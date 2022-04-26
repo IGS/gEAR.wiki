@@ -79,7 +79,17 @@ The default profile (Hearing) contains 10 datasets that offer a broad overview o
 * **Creating a new profile:**
 
 In the dataset explorer, open profile management (on the left bar) and choose the plus icon to create a new profile. Add a profile name and click add. After you click add, you will see the new profile name in the dropdown menu. To add datasets to this profile, click the plus sign shown in the entry for each dataset, to remove already added datasets use the minus icon. If a dataset is already in the profile or if you do not have permission to modify a particular profile the plus sign will be grayed out.  To see what profiles are currently in the profile, click the eye icon. If you wish to make another profile your default on the homepage (i.e. a profile other than the default Hearing profile) click the blue thumbs up arrow. 
+
 <img width="700" alt="Screen Shot 2022-04-25 at 12 49 32 PM" src="https://user-images.githubusercontent.com/28451557/165136184-6968ff4b-c72e-44d5-bca9-1fc9bff3096b.png">
+
+## EpiViz displays:
+gEAR offers visualization of functional genomics data through integration with Epiviz ([EpiViz site](https://epiviz.github.io/)). EpiViz displays can be viewed in existing profiles or in the dataset explorer (similar to how datasets are viewed by clicking the eye icon). 
+
+<img width="700" alt="Screen Shot 2022-04-26 at 9 47 35 AM" src="https://user-images.githubusercontent.com/28451557/165314788-83f19996-e2bb-4f71-aeaf-33090ff20822.png">
+
+EpiViz displays are separated into several panels. The top panel displays the genome build for the searched gene of interest (atoh1 in the example below), while the panels below show the expression profiles of the various samples present in the dataset. Both panels have various controls for zooming into regions, or changing plot attributes. 
+
+<img width="700" alt="Screen Shot 2022-04-26 at 9 52 32 AM" src="https://user-images.githubusercontent.com/28451557/165315796-05158d65-7c80-41bc-b115-71daaa35751e.png">
 
 
 # Analysis tools
@@ -93,7 +103,19 @@ The comparison tool is designed for comparing differences in gene expression (e.
 ## Single Cell Workbench:
 The workbench for single cell RNAseq (scRNAseq) is designed to allow biologists meaningful access to single cell data, even with limited informatics training. The workbench begins by selecting a dataset for analysis, and then offers analysis tools following several standard pre-processing steps. It was designed to mimic the workflow of a standardized Seurat pipeline. For more in depth instruction of how to use this tool, see the instructions on the tool page ([Link](https://umgear.org/analyze_dataset.html)) or a detailed walkthrough here (TO ADD WALKTHROUGH). 
 ## Multigene curator:
+The multigene curator [Link](https://umgear.org/multigene_curator.html) allows for the creation of displays and plots involving more than one gene (e.g. heatmaps, volcano plots, quadrant plots, etc). 
 
+### Steps to create a multigene display
+
+1. Select a dataset to plot
+2. Choose a plot type
+3. Add gene names of interest. 
+Genes can either be added manually or via a gene cart. If you start typing a gene name, all genes that match and are present in the dataset will be displayed in the dropdown menu
+4. Select what groups and plot attributes to include
+5. Create plot
+After creating the plot, the display can either be saved as a display for the dataset used (Save New Display), or downloaded as an image. Note: if you make a multigene display the default view for a dataset, it will only be used as the default view if 'Multigene display' is toggled on during a search. Also during this step, you can create a new gene cart from the genes selected to be included in the plot.
+
+<img width="700" alt="Screen Shot 2022-04-26 at 10 11 12 AM" src="https://user-images.githubusercontent.com/28451557/165319419-bd8b76f4-00c2-4fbd-a182-dfd1a6f8ddc0.png">
 
 ## Gene carts
 Similar to how profiles are used on gEAR to collect datasets, gene carts are used to make comparisons of multiple genes easier across multiple analyses. Gene carts have various functions throughout the site but their most common use is to create user defined lists of genes that can be  added into multigene plots or other plotting functions. For example, if you find a set of genes in one analysis (or from a manuscript) and want to view how they differ between treatment groups in another dataset, you could either manually add the gene names each time you wish to use them or store them together in a gene cart and be able to quickly access and share your gene lists with others. 
@@ -111,12 +133,17 @@ Open the gene cart manager by clicking on your username in the top right of the 
 
 * **From the RNAseq comparison tool:**
 
+In the RNAseq comparison tool, you can create a new gene cart containing your genes of interest directly from the plotting or statistical results. After making a plot, click and drag to select genes of interest (genes selected will show on the right side of the page). To download a text file listing all the genes use the download icon while the cart icon adds all the selected genes to a new gene cart which can be used elsewhere. 
+
+<img width="1281" alt="Screen Shot 2022-04-26 at 10 51 31 AM" src="https://user-images.githubusercontent.com/28451557/165328652-2eef196d-7cd9-4764-aa3b-999166d31121.png">
+
 
 
 * **Using created or public gene carts**
+
 Gene carts can be used in the multigene display and gene expression tools. To use in the multigene viewer (and create your own visualiations), choose the dataset you wish to view and then under step 3, use the dropdown menu next to 'load from gene cart' to add your genes. 
 
-<img width="598" alt="Screen Shot 2022-04-25 at 3 30 54 PM" src="https://user-images.githubusercontent.com/28451557/165160753-90686dce-3d3e-4fb2-8552-632c2b81a2f5.png">
+<img width="700" alt="Screen Shot 2022-04-25 at 3 30 54 PM" src="https://user-images.githubusercontent.com/28451557/165160753-90686dce-3d3e-4fb2-8552-632c2b81a2f5.png">
 
 Gene carts can be used on already created visualizations using the gene expression tool on the homepage. First, click the strand of DNA to change the search type from single to multigene (icon is two DNA strands). The click on the cart to select what gene cart you would like to add. Press search to search for gene cart visualizations of your genes of interest (Note: not all profiles have multigene visualizations, the multigene viewer tool can be used to create new visualizations). 
 
@@ -140,4 +167,23 @@ Currently gEAR supports the upload of:
 * Epigenetic data (Through integration with EpiViz)
 
 ## Data curation:
+The ability to create a variety of visualizations for the same dataset is one of the major strengths of the gEAR platform. In addition to the displays created by the initial uploader, if there are visualizations that are better suited to your question about a dataset you can quickly create new custom displays based on either your own analysis or primary analysis done by the uploader. 
+
+Besides for visualizations created in the multigene curator or analysis tools (see above), custom displays can be added to profiles. To open a dataset in the curation tool (the same tool you see following initial dataset upload), click the dropdown menu for the dataset you wish to make a new display for and choose the curate display option (If you are searching in the dataset explorer, you will need to select the particular dataset you wish to use with the eye icon first). 
+
+<img width="700" alt="Screen Shot 2022-04-26 at 10 19 28 AM" src="https://user-images.githubusercontent.com/28451557/165321852-32433436-ac4e-4722-9531-36edac62838f.png">
+
+In the curation display window, you will see all the displays that are public or owned/shared with you. The current default view will be denoted by a default tag in the corner of the plot image. To create a new display click the add display box.
+
+<img width="700" alt="Screen Shot 2022-04-26 at 10 23 05 AM" src="https://user-images.githubusercontent.com/28451557/165322281-8487e0cc-3e92-4390-aaec-625b9b18c728.png">
+
+Choosing add display will open a new window which will have two choices for Dataset Type (Primary Data and Stored Analysis). Primary Data allows for plotting of data directly from the information uploaded. Choosing stored analysis allows for plotting from data that has been processed from the raw data in some way. Depending on the dataset, this could be an analysis uploaded by the dataset authors or a saved analysis you have conducted in one of the analysis tools (e.g. single cell workbench). Note: not all datasets will have a stored analysis (but you can create one).
+
+After selecting the data source, the next step is to select the type of display you wish to create.  Some choices may not be available depending on observations in the particular dataset you are interested in. 
+
+After adding the plot option you wish and a name for the plot, selecting create plot will bring you back to the display selection screen where you can choose what plot to make as the default for that dataset.
+
+<img width="500" alt="Screen Shot 2022-04-26 at 10 31 33 AM" src="https://user-images.githubusercontent.com/28451557/165324083-a328679f-505b-4e69-86bb-089a9829108e.png">
+
+
 
