@@ -23,7 +23,7 @@ The following R code goes through preparing a dataset for upload to gEAR using t
 			names(obs) = c("observations","genotype", "gender")
 ```
 
-Below is an example observation file. The first column must be named observations with rows corresponding to your sample names. You can add any additional columns that you would like to be able to use for comparison in gEAR. If you have replicate samples, to enable all the functionalities of the statistical tools in gEAR, please include a column with the name 'replicate' and values similar to below.
+Below is an example observation file. The first column must be named observations with rows corresponding to your sample names. You can add any additional columns that you would like to be able to use for comparison in gEAR. If you have replicate samples, to enable all the functionalities of the statistical tools in gEAR, please include a column with the name 'replicate' and values similar to below. The code for adding a replicate column is below, just change the names in the group_by function to match your own column names.
 
 <img width="300" alt="Screen Shot 2022-05-11 at 12 05 58 PM" src="https://user-images.githubusercontent.com/28451557/167896477-a486792d-24a0-4a30-9e18-56a4a41d39a8.png">
 
