@@ -6,6 +6,7 @@
 * [Viewing dataset information](https://github.com/IGS/gEAR/wiki#viewing-dataset-information)
 * [Profiles](https://github.com/IGS/gEAR/wiki#profiles)
 * [EpiViz displays](https://github.com/IGS/gEAR/wiki#epiviz-displays)
+* [Sharing profiles/datasets](https://github.com/IGS/gEAR/wiki#sharing-with-others)
 # Analysis tools
 * [RNA-seq comparison tool](https://github.com/IGS/gEAR/wiki#comparison-tool)
 * [Single Cell Workbench](https://github.com/IGS/gEAR/wiki#single-cell-workbench)
