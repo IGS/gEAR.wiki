@@ -28,10 +28,9 @@ Searching for genes of interest in public datasets is one of the most common use
 
 <img width="700" alt="Screen Shot 2022-04-25 at 7 48 24 AM" src="https://user-images.githubusercontent.com/28451557/165085274-6b9f8261-b0df-4a19-9d37-bb2e77f47c1d.png">
 
-For more information about searching for genes of interest and other options see:
-* Walkthrough Slides/Video 
-* Detailed Walkthrough
- LINK UPDATED SOON
+For more information about searching for genes of interest and other basic functions in gEAR see:
+* Walkthrough Video [Video](https://www.youtube.com/watch?v=sr_kvm7W4OE)
+
 
 ## Finding datasets:
 If you wish to look at results for a particular dataset or explore what datasets are available, you can either search by adding terms to the explore datasets box on the homepage or launch the dataset explorer (Either option will open the dataset explorer)
