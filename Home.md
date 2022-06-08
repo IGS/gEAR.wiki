@@ -181,9 +181,8 @@ Multigene displays can also be toggled on the results page:
 ## Sharing and group profiles
 * Update coming soon
 
-# Data upload and creating displays/profiles
 
-## Data upload:
+# Data upload:
 
 For more information on how to upload different types of data into gEAR, see our [upload documentation](https://github.com/IGS/gEAR/blob/main/docs/Documentation/UploadingOverview.md).
 Currently gEAR supports the upload of:
@@ -192,7 +191,7 @@ Currently gEAR supports the upload of:
 * Microarray data
 * Epigenetic data (Through integration with EpiViz)
 
-## Data curation:
+# Data curation:
 
 The ability to create a variety of visualizations for the same dataset is one of the major strengths of the gEAR platform. In addition to the displays created by the initial uploader, if there are visualizations that are better suited to your question about a dataset you can quickly create new custom displays based on either your own analysis or primary analysis done by the uploader. 
 
