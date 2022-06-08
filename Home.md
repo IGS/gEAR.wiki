@@ -91,7 +91,7 @@ EpiViz displays are separated into several panels. The top panel displays the ge
 
 <img width="700" alt="Screen Shot 2022-04-26 at 9 52 32 AM" src="https://user-images.githubusercontent.com/28451557/165315796-05158d65-7c80-41bc-b115-71daaa35751e.png">
 
-## Sharing with others
+## Sharing with others/ Permalinks
 While public profiles and datasets are visible to all gEAR users, any dataset or profile can be shared via a URL. To share, find the dataset or profile in the dataset explorer page and choose the share icon next to either the profile or dataset name to copy the URL to your clipboard (see below). A common use of these URLs is to provide a link in manuscript figure captions to allow readers to conduct their own exploration of data used in a manuscript figure.
 
 If you wish to share datasets or profiles with a group of individuals (functionality currently in development) contact the curator team for assistance with setting up group permissions.
