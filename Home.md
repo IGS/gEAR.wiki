@@ -14,7 +14,7 @@ The gEAR is maintained by a team at the University of Maryland School of Medicin
 # Basic Features
  The following sections goes over some basic functionality of the gEAR.
 
-## Creating a gEAR account:
+## Creating a gEAR account
 To create an account, click the create account button at the top right of the homepage or follow the link here ([Create gEAR Account](https://umgear.org/create_account.html)). On this page you will enter some basic information about you and your email address (which can be used to recover your password). After creating an account, you will have access to all the tools available on the gEAR. To see your user information, click on your username in the top right. 
 
 ## Home page 
@@ -23,7 +23,7 @@ The gEAR homepage ([umgear.org](https://umgear.org/)) contains links to the most
 <img width="700" alt="Screen Shot 2022-04-25 at 8 35 42 AM" src="https://user-images.githubusercontent.com/28451557/165090152-58143d40-3165-4e32-a79f-e4587f9ab010.png">
 
 
-## Searching for genes of interest:
+## Searching for genes of interest
 Searching for genes of interest in public datasets is one of the most common uses of the gEAR platform. A good place to start searching is on the homepage. To search for your gene of interest, put your gene name in the gene expression search bar (see below) and press search.
 
 <img width="700" alt="Screen Shot 2022-04-25 at 7 48 24 AM" src="https://user-images.githubusercontent.com/28451557/165085274-6b9f8261-b0df-4a19-9d37-bb2e77f47c1d.png">
@@ -32,7 +32,7 @@ For more information about searching for genes of interest and other basic funct
 * Walkthrough Video [Video](https://www.youtube.com/watch?v=sr_kvm7W4OE)
 
 
-## Finding datasets:
+## Finding datasets
 If you wish to look at results for a particular dataset or explore what datasets are available, you can either search by adding terms to the explore datasets box on the homepage or launch the dataset explorer (Either option will open the dataset explorer)
 <img width="1270" alt="Screen Shot 2022-04-25 at 9 17 19 AM" src="https://user-images.githubusercontent.com/28451557/165096966-65a4ce7a-0819-4c1b-bd33-690f8f1b1a65.png">
 
@@ -41,7 +41,7 @@ Once in the dataset explorer you can refine your search by type of data, date, o
 <img width="700" alt="Screen Shot 2022-04-25 at 9 40 16 AM" src="https://user-images.githubusercontent.com/28451557/165101613-7d987c0b-e072-413c-8ab0-ade31d72f749.png">
 
 
-## Gene annotations:
+## Gene annotations
 Gene annotations can be viewed on the gEAR platform in several ways. After searching for a gene, you will see several annotation results at the top of the screen. 
 * **Annotation by organism:**
     * The icons under this header will provide information about genes across different species. In the example below (searching for Atoh1) currently shows the mouse annotation as highlighted. Choosing other organism icons will provide the name of the gene in that organism (e.g. ATOH1 in humans) and update the external links to match the gene name listed after "Showing results for gene:".
@@ -55,7 +55,7 @@ Gene annotations can be viewed on the gEAR platform in several ways. After searc
     * Clicking on the functional annotation text will expand the window to show additional information for the gene of choice including: GO terms, full names, and any aliases. 
 <img width="700" alt="Screen Shot 2022-04-25 at 8 58 21 AM" src="https://user-images.githubusercontent.com/28451557/165094332-c56b29e5-c644-4255-aec2-38ba1dde3959.png">
 
-## Viewing dataset information:
+## Viewing dataset information
 There are two ways of viewing the information associated with a dataset:
 1. Within the dataset explorer, click the expand button located on the right side of each entry.
 <img width="700" alt="Screen Shot 2022-04-25 at 12 33 48 PM" src="https://user-images.githubusercontent.com/28451557/165133610-6ee0ad79-44c4-4309-86c8-140287591540.png">
@@ -64,7 +64,7 @@ There are two ways of viewing the information associated with a dataset:
 
 <img width="700" alt="Screen Shot 2022-04-25 at 12 36 38 PM" src="https://user-images.githubusercontent.com/28451557/165134122-80917bbd-d0e1-499d-a6b8-f7fc2edcb3be.png">
 
-## Profiles:
+## Profiles
 Profiles are gEAR's way of collecting together datasets around a similar topic. The gEAR team maintains a number of curated profiles but any user can create their own profile of datasets to explore. 
 
 * **Selecting a premade profile:**
@@ -81,7 +81,7 @@ In the dataset explorer, open profile management (on the left bar) and choose th
 
 <img width="700" alt="Screen Shot 2022-04-25 at 12 49 32 PM" src="https://user-images.githubusercontent.com/28451557/165136184-6968ff4b-c72e-44d5-bca9-1fc9bff3096b.png">
 
-## EpiViz displays:
+## EpiViz displays
 gEAR offers visualization of functional genomics data through integration with Epiviz ([EpiViz site](https://epiviz.github.io/)). EpiViz displays can be viewed in existing profiles or in the dataset explorer (similar to how datasets are viewed by clicking the eye icon). 
 
 <img width="700" alt="Screen Shot 2022-04-26 at 9 47 35 AM" src="https://user-images.githubusercontent.com/28451557/165314788-83f19996-e2bb-4f71-aeaf-33090ff20822.png">
@@ -106,7 +106,7 @@ gEAR incorporates several tools for analyzing data with the goal of improving th
 
 <img width="700" alt="Screen Shot 2022-04-25 at 2 20 00 PM" src="https://user-images.githubusercontent.com/28451557/165150136-7ed4a9a1-3171-443f-bd3d-970ce243a26f.png">
 
-## Comparison tool:
+## Comparison tool
 The comparison tool is designed for comparing differences in gene expression (e.g. bulk RNAseq) between two groups of samples and testing for statistical differences in expression (Note: If the dataset does not have replicates, statistical tests will be unavailable. For more in depth instruction of how to use this tool, see the instructions on the tool page ([Link](https://umgear.org/compare_datasets.html)).
 
 To get started with the RNAseq comparison tool, select the dataset you wish to use in the dropdown menu and the condition you would like to compare on your x and y axis. Groups can be included or excluded from the analysis using the dropdown and toggle menus. After clicking the plot button, you will notice that genes less than 2 fold change are omitted from the plot (to increase plotting speed), this setting can be changed by increasing or decreasing the fold change cutoff option. Similarly there are options for colorizing or only including genes on the plot which reach a set threshold for significance between groups. In order to perform statistical testing, the dataset must have a column named "replicate" with the replicate ID number for each sample.
@@ -115,7 +115,7 @@ To get started with the RNAseq comparison tool, select the dataset you wish to u
 
 
 
-## Single Cell Workbench:
+## Single Cell Workbench
 The workbench for single cell RNAseq (scRNAseq) is designed to allow biologists meaningful access to single cell data, even with limited informatics training. The workbench begins by selecting a dataset for analysis, and then offers analysis tools following several standard pre-processing steps. It was designed to mimic the workflow of a standardized Seurat pipeline. For more in depth instruction of how to use this tool, see the instructions on the tool page ([Link](https://umgear.org/analyze_dataset.html)). 
 
 After opening the single cell workbench and choosing a dataset, there will be a choice whether to conduct a new analysis or start from a stored analysis. Stored analysis starts with precomputed results, either uploaded by the dataset owner or from an analysis already conducted and saved on the gEAR platform.
@@ -125,7 +125,7 @@ To start at the beginning of the single cell processing steps (i.e. without usin
 
 <img width="700" alt="Screen Shot 2022-04-26 at 2 10 37 PM" src="https://user-images.githubusercontent.com/28451557/165365092-1b526fe0-d173-4882-8d6c-f72378756a93.png">
 
-## Multigene curator:
+## Multigene curator
 
 
 The multigene curator [Link](https://umgear.org/multigene_curator.html) allows for the creation of displays and plots involving more than one gene (e.g. heatmaps, volcano plots, quadrant plots, etc). 
@@ -181,8 +181,7 @@ Multigene displays can also be toggled on the results page:
 ## Sharing and group profiles
 * Update coming soon
 
-
-# Data upload:
+# Data upload
 
 For more information on how to upload different types of data into gEAR, see our [upload documentation](https://github.com/IGS/gEAR/blob/main/docs/Documentation/UploadingOverview.md).
 Currently gEAR supports the upload of:
@@ -191,7 +190,7 @@ Currently gEAR supports the upload of:
 * Microarray data
 * Epigenetic data (Through integration with EpiViz)
 
-# Data curation:
+# Data curation
 
 The ability to create a variety of visualizations for the same dataset is one of the major strengths of the gEAR platform. In addition to the displays created by the initial uploader, if there are visualizations that are better suited to your question about a dataset you can quickly create new custom displays based on either your own analysis or primary analysis done by the uploader. 
 
