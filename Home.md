@@ -181,6 +181,8 @@ Multigene displays can also be toggled on the results page:
 ## Sharing and group profiles
 * Update coming soon
 
+# Test header
+
 # Data upload
 
 For more information on how to upload different types of data into gEAR, see our [upload documentation](https://github.com/IGS/gEAR/blob/main/docs/Documentation/UploadingOverview.md).
@@ -210,5 +212,5 @@ After adding the plot option you wish and a name for the plot, selecting create 
 
 <img width="500" alt="Screen Shot 2022-04-26 at 10 31 33 AM" src="https://user-images.githubusercontent.com/28451557/165324083-a328679f-505b-4e69-86bb-089a9829108e.png">
 
-# Test header
+
 
