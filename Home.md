@@ -181,7 +181,6 @@ Multigene displays can also be toggled on the results page:
 ## Sharing and group profiles
 * Update coming soon
 
-# Test header
 
 # Upload data
 
