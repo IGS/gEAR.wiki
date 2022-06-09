@@ -211,5 +211,16 @@ After adding the plot option you wish and a name for the plot, selecting create 
 
 <img width="500" alt="Screen Shot 2022-04-26 at 10 31 33 AM" src="https://user-images.githubusercontent.com/28451557/165324083-a328679f-505b-4e69-86bb-089a9829108e.png">
 
+# Data download
+
+Public data in the gEAR platform can be downloaded in two ways:
+ * As a bundled file, containing the data files exactly as they were uploaded by the dataset owner. For more information on data formats used during upload, see our upload documentation ([Link](https://github.com/IGS/gEAR/blob/main/docs/Documentation/UploadingOverview.md))
+ * Via a formatted h5AD file, where each dataset upload is converted into a identical format. For more information on the h5AD file format see ([Link](https://anndata-tutorials.readthedocs.io/en/latest/getting-started.html))
+
+To download a dataset, search a gene in the public profile of interest then use the dropdown menu to select which download option you prefer.
+
+<img width="700" alt="Screen Shot 2022-06-09 at 9 31 35 AM" src="https://user-images.githubusercontent.com/28451557/172859524-bb846ccf-3918-4cb8-86d0-92d1cef6cdaa.png">
+
+
 
 
