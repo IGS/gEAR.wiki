@@ -12,7 +12,6 @@ The gEAR is maintained by a team at the University of Maryland School of Medicin
 
 
 # Basic Features
- The following sections goes over some basic functionality of the gEAR.
 
 ## Creating a gEAR account
 To create an account, click the create account button at the top right of the homepage or follow the link here ([Create gEAR Account](https://umgear.org/create_account.html)). On this page you will enter some basic information about you and your email address (which can be used to recover your password). After creating an account, you will have access to all the tools available on the gEAR. To see your user information, click on your username in the top right. 
@@ -29,11 +28,11 @@ Searching for genes of interest in public datasets is one of the most common use
 <img width="700" alt="Screen Shot 2022-04-25 at 7 48 24 AM" src="https://user-images.githubusercontent.com/28451557/165085274-6b9f8261-b0df-4a19-9d37-bb2e77f47c1d.png">
 
 For more information about searching for genes of interest and other basic functions in gEAR see:
-* Walkthrough Video [Video](https://www.youtube.com/watch?v=sr_kvm7W4OE)
+* [Walkthrough Video](https://www.youtube.com/watch?v=sr_kvm7W4OE)
 
 
 ## Finding datasets
-If you wish to look at results for a particular dataset or explore what datasets are available, you can either search by adding terms to the explore datasets box on the homepage or launch the dataset explorer (Either option will open the dataset explorer)
+If you wish to look at results for a particular dataset or explore what datasets are available, you can either search by adding terms to the explore datasets box on the homepage or launch the dataset explorer (Either option will open the dataset explorer).
 <img width="1270" alt="Screen Shot 2022-04-25 at 9 17 19 AM" src="https://user-images.githubusercontent.com/28451557/165096966-65a4ce7a-0819-4c1b-bd33-690f8f1b1a65.png">
 
 Once in the dataset explorer you can refine your search by type of data, date, organism, etc. by choosing options on the left side of the page. To search for genes within a particular dataset, click on the eye symbol and enter your gene/genes of interest in the search box.
@@ -95,7 +94,7 @@ While public profiles and datasets are visible to all gEAR users, any dataset or
 
 If you wish to share datasets or profiles with a group of individuals (functionality currently in development) contact the curator team for assistance with setting up group permissions.
 
-If you would like custom permalinks (e.g. for including in a manuscript figure caption), please contact our curator team for assistance.
+If you would like custom permalinks , please contact our curator team for assistance.
 
 <img width="700" alt="Screen Shot 2022-05-20 at 9 26 36 AM" src="https://user-images.githubusercontent.com/28451557/169538177-9b130082-9070-43d8-b11e-696404317783.png">
 
