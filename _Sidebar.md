@@ -16,9 +16,9 @@
 * [Bulk RNAseq data](https://github.com/IGS/gEAR/blob/main/docs/Documentation/UploadingOverview.md#bulk-rnaseq-data)
 * [Single Cell data](https://github.com/IGS/gEAR/blob/main/docs/Documentation/UploadingOverview.md#single-cell-rnaseq)
 * [Epigenetic data](https://github.com/IGS/gEAR/blob/main/docs/Documentation/UploadingOverview.md#epigenetic-data-epiviz)
-# Data curation:
+# Data curation
 * [Curation overview](https://github.com/IGS/gEAR/wiki#data-curation)
-# Data download:
+# Data download
 * [Downloading Public data](https://github.com/IGS/gEAR/wiki#data-download)
-# Frequently Asked Questions:
+# Frequently Asked Questions
 * [Frequently Asked Questions](https://github.com/IGS/gEAR/wiki/Frequently-Asked-Questions)
