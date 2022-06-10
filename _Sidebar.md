@@ -10,7 +10,7 @@
 # Analysis tools
 * [RNA-seq comparison tool](https://github.com/IGS/gEAR/wiki#comparison-tool)
 * [Single Cell Workbench](https://github.com/IGS/gEAR/wiki#single-cell-workbench)
-* [Multigene curator](https://github.com/IGS/gEAR/wiki#multigene-curator)
+* [Building heatmaps, volcano plots, etc](https://github.com/IGS/gEAR/wiki#multigene-curator)
 # Data upload
 * [Data upload overview](https://github.com/IGS/gEAR/blob/main/docs/Documentation/UploadingOverview.md)
 * [Bulk RNAseq data](https://github.com/IGS/gEAR/blob/main/docs/Documentation/UploadingOverview.md#bulk-rnaseq-data)
