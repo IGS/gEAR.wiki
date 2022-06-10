@@ -7,6 +7,7 @@
 * [Profiles](https://github.com/IGS/gEAR/wiki#profiles)
 * [EpiViz displays](https://github.com/IGS/gEAR/wiki#epiviz-displays)
 * [Sharing with others/Permalinks](https://github.com/IGS/gEAR/wiki#sharing-with-others-permalinks)
+* [Creating gene carts](https://github.com/IGS/gEAR/wiki#gene-carts)
 # Analysis tools
 * [RNA-seq comparison tool](https://github.com/IGS/gEAR/wiki#comparison-tool)
 * [Single Cell Workbench](https://github.com/IGS/gEAR/wiki#single-cell-workbench)
