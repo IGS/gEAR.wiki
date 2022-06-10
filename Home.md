@@ -66,7 +66,7 @@ There are two ways of viewing the information associated with a dataset:
 ## Profiles
 Profiles are gEAR's way of collecting together datasets around a similar topic. The gEAR team maintains a number of curated profiles but any user can create their own profile of datasets to explore. 
 
-* **Selecting a premade profile:**
+### Selecting a premade profile
 
 To select a profile you wish to search within, use the dropdown menu in the gene expression viewer to pick a profile (you will see options for highlighted profiles, you own profiles, profiles from groups you are a part of, and profiles shared with you. 
 
@@ -74,14 +74,27 @@ To select a profile you wish to search within, use the dropdown menu in the gene
 
 The default profile (Hearing) contains 10 datasets that offer a broad overview of gene expression while other profiles may be devoted to specific organisms (e.g. zebrafish) or collections of displays used in individual publications. Profiles can be created and modified in the Dataset Explorer (Note: you can't directly modify profiles owned by others but feel free to make duplicates with any modifications you wish). 
 
-* **Creating a new profile:**
+### Creating a new profile
 
 In the dataset explorer, open profile management (on the left bar) and choose the plus icon to create a new profile. Add a profile name and click add. After you click add, you will see the new profile name in the dropdown menu. To add datasets to this profile, click the plus sign shown in the entry for each dataset, to remove already added datasets use the minus icon. If a dataset is already in the profile or if you do not have permission to modify a particular profile the plus sign will be grayed out.  To see what profiles are currently in the profile, click the eye icon. If you wish to make another profile your default on the homepage (i.e. a profile other than the default Hearing profile) click the blue thumbs up arrow. 
 
 <img width="700" alt="Screen Shot 2022-04-25 at 12 49 32 PM" src="https://user-images.githubusercontent.com/28451557/165136184-6968ff4b-c72e-44d5-bca9-1fc9bff3096b.png">
 
+### Arranging a profile
+
+The layout of profiles (e.g. how they are viewed when searching) can be altered in the dataset explorer. 
+
+First, select the profile you wish to alter using the Profile Management dropdown (note: you can only alter profiles you own, but feel free to make duplicates of other profiles and alter however you wish). 
+
+Next click on the arrangement view button (top center of page). If you do not have permission to alter the layout of the profile, this button will not be present. 
+
+By dragging, you can rearrange the order and size of each dataset within the profile. Make sure to hit save when finished.
+
+<img width="700" alt="Screen Shot 2022-06-10 at 8 48 31 AM" src="https://user-images.githubusercontent.com/28451557/173068186-38b7a9e9-ee96-4771-9225-4e10669c4053.png">
+
+
 ## EpiViz displays
-gEAR offers visualization of functional genomics data through integration with Epiviz ([EpiViz site](https://epiviz.github.io/)). EpiViz displays can be viewed in existing profiles or in the dataset explorer (similar to how datasets are viewed by clicking the eye icon). 
+gEAR offers visualization of functional genomics data through integration with Epiviz ([EpiViz site](https://epiviz.github.io/)). EpiViz displays can be viewed in existing profiles or in the dataset explorer (similar to how other datasets are viewed by clicking the eye icon). 
 
 <img width="700" alt="Screen Shot 2022-04-26 at 9 47 35 AM" src="https://user-images.githubusercontent.com/28451557/165314788-83f19996-e2bb-4f71-aeaf-33090ff20822.png">
 
@@ -127,7 +140,7 @@ To start at the beginning of the single cell processing steps (i.e. without usin
 ## Multigene curator
 
 
-The multigene curator [Link](https://umgear.org/multigene_curator.html) allows for the creation of displays and plots involving more than one gene (e.g. heatmaps, volcano plots, quadrant plots, etc). 
+The multigene curator ([Link](https://umgear.org/multigene_curator.html)) allows for the creation of displays and plots involving more than one gene (e.g. heatmaps, volcano plots, quadrant plots, etc). 
 
 ### Steps to create a multigene display
 
@@ -177,10 +190,6 @@ Multigene displays can also be toggled on the results page:
 
 <img width="700" alt="Screen Shot 2022-04-25 at 3 42 29 PM" src="https://user-images.githubusercontent.com/28451557/165162494-304abec6-c3e9-4bb0-8899-9375adc0d9e9.png">
 
-## Sharing and group profiles
-* Update coming soon
-
-
 # Upload data
 
 For more information on how to upload different types of data into gEAR, see our [upload documentation](https://github.com/IGS/gEAR/blob/main/docs/Documentation/UploadingOverview.md).
@@ -202,7 +211,7 @@ In the curation display window, you will see all the displays that are public or
 
 <img width="700" alt="Screen Shot 2022-04-26 at 10 23 05 AM" src="https://user-images.githubusercontent.com/28451557/165322281-8487e0cc-3e92-4390-aaec-625b9b18c728.png">
 
-Choosing add display will open a new window which will have two choices for Dataset Type (Primary Data and Stored Analysis). Primary Data allows for plotting of data directly from the information uploaded. Choosing stored analysis allows for plotting from data that has been processed from the raw data in some way. Depending on the dataset, this could be an analysis uploaded by the dataset authors or a saved analysis you have conducted in one of the analysis tools (e.g. single cell workbench). Note: not all datasets will have a stored analysis (but you can create one).
+Choosing add display will open a new window which will have two choices for Dataset Type (Primary Data and Stored Analysis). Primary Data allows for plotting of data directly from the information uploaded (i.e. UMAP/tSNE coordinates or counts provided by the uploading individual). Choosing stored analysis allows for plotting from data that has been processed from the raw data in some way. Depending on the dataset, this could be an analysis uploaded by the dataset authors or a saved analysis you have conducted in one of the analysis tools (e.g. single cell workbench). Note: not all datasets will have a stored analysis (but you can create one).
 
 After selecting the data source, the next step is to select the type of display you wish to create.  Some choices may not be available depending on observations in the particular dataset you are interested in. 
 
