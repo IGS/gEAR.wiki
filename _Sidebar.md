@@ -20,6 +20,6 @@
 # Data curation
 * [Curation/ single gene plotting](https://github.com/IGS/gEAR/wiki#curate-data-build-plots)
 # Data download
-* [Downloading public data](https://github.com/IGS/gEAR/wiki#data-download)
+* [Downloading public data](https://github.com/IGS/gEAR/wiki#downloading-data)
 # Frequently Asked Questions
 * [Frequently Asked Questions](https://github.com/IGS/gEAR/wiki/Frequently-Asked-Questions)
