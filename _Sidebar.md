@@ -19,6 +19,7 @@
 * [Epigenetic data](https://github.com/IGS/gEAR/blob/main/docs/Documentation/UploadingOverview.md#epigenetic-data-epiviz)
 # Data curation
 * [Curation/ single gene plotting](https://github.com/IGS/gEAR/wiki#curate-data-build-plots)
+* [Editing information after upload](https://github.com/IGS/gEAR/wiki#editing-dataset-information-after-upload)
 # Data download
 * [Downloading public data](https://github.com/IGS/gEAR/wiki#downloading-data)
 # Frequently Asked Questions
