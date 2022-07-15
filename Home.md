@@ -219,6 +219,13 @@ After adding the plot option you wish and a name for the plot, selecting create 
 
 <img width="500" alt="Screen Shot 2022-04-26 at 10 31 33 AM" src="https://user-images.githubusercontent.com/28451557/165324083-a328679f-505b-4e69-86bb-089a9829108e.png">
 
+## Editing dataset information after upload
+
+The dataset information shown in the dataset explore can be edited by the dataset's owner following upload. To edit, click the expand button in the dataset explore then the pencil icon. On this page you can edit the dataset title, description, as well as add a Pubmed or GEO id. Note: Special characters cannot be used in the dataset title or descriptions.
+
+<img width="1572" alt="Screen Shot 2022-07-15 at 8 20 16 AM" src="https://user-images.githubusercontent.com/28451557/179221840-90231c6d-0b97-4770-b9b9-6ced3ed86586.png">
+
+
 # Downloading data
 
 Public data in the gEAR platform can be downloaded in two ways:
