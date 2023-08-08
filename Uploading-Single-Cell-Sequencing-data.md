@@ -36,54 +36,29 @@ COPYFILE_DISABLE=1 tar -cf upload1.tar *.tsv *.mtx (mac)
 # B. Prepare the files based on seurat processed output (all the command below are R script)
 
 ```r
+
 suppressMessages(library("Seurat"));suppressMessages(library(dplyr)); suppressMessages(library(biomaRt))
 
 metadata <- function(object,group){
   meta <- as.data.frame(cbind(row.names(object@meta.data), object@meta.data, Embeddings(object[["umap"]])))
   colnames(meta)[1] <- "observations"
   return(meta)
-
-
-
-expression_matrix <- function(obj,ensembl){
-  
-  t1.m=data.frame(GetAssayData(object = obj))
-  
-  t1.m.ann=merge(ensembl,t1.m,by.y=0,by.x="gene_symbol")
-  
-  t3=t1.m.ann[grep("EN",t1.m.ann$ensembl_ID),]
-  t4=t3[-c(1:2)]
-  t4.s=t4[order(names(t4))]
-  t5=cbind(t3[,2],t4.s)
-  names(t5)[1]=c("ensembl_ID")
-  
-  return(t5)
-  
 }
 
-genes_creation <- function(obj,ensembl){
-  
-  t1.m=data.frame(GetAssayData(object = obj))
-  
-  t1.m.ann=merge(ensembl,t1.m,by.y=0,by.x="gene_symbol")
-  
-  t3=t1.m.ann[grep("EN",t1.m.ann$ensembl_ID),]
-  t4=t3[c(2,1)]
-  names(t4)=c("ensembl_ID","gene_symbol")
-  
-  return(t4)
-  
-}
+
 ```
 
 Path to your RDS file of Seurat analysis result
 ```r
-path="~/demo.RDS"
-data <- readRDS(path)
+SeuratObj<-readRDS("SeuratObject.rds")
+
 
 
 ##create metadata sheet using function above
-obs <- metadata(data)
+
+obs <- metadata(SeuratObj)
+
+t1.m=data.frame(GetAssayData(object = SeuratObj))
 
 #add replicate column based on cell_type
 obs <- obs %>% group_by(cell_type) %>% mutate(replicate = row_number())
@@ -102,40 +77,49 @@ Don’t put “,” or “  “ in the column name, otherwise, the multi-genes d
 
 Prepare annotation
 ```r
+t1.m=data.frame(GetAssayData(object = SeuratObj))
+
 mart = useMart( 'ensembl' )
 datasets <- listDatasets(mart)
 mart = useDataset( 'mmusculus_gene_ensembl' , mart = mart )
 ensembl = getBM( attributes = c('ensembl_gene_id','external_gene_name') , mart=mart)
-names(ensembl)[2] = "gene_symbol"
-##human reference
-##mart = useDataset( 'hsapiens_gene_ensembl' , mart = mart )
+names(ensembl) = c("ensembl_ID","gene_symbol")
 
+
+t1.m.ann=merge(ensembl,t1.m,by.y=0,by.x="gene_symbol",all.y = T)
 
 names(ensembl) = c("ensembl_ID","gene_symbol")
 ensembl.dedup=ensembl[!duplicated(ensembl$gene_symbol),]
 
+
+counter=1
+for (i in 1:length(t1.m.ann$ensembl_ID)){
+  if (is.na(t1.m.ann$ensembl_ID[i])){
+    t1.m.ann$ensembl_ID[i]=paste0("FAKE",counter)
+    counter=counter+1}
+}
+genes<- t1.m.ann[,2:1]
 ```
 
 Create count matrix
 ```r
-count <- expression_matrix(data, ensembl.dedup)
+counts<-t1.m.ann[,-1]
 
 #names(count)=gsub("X","",names(count))
 
 #if the “-“ is changed to “.” by R, using this script to replace “-“ to “.”
-colnames(count)=gsub("[.]","-",colnames(count))
+colnames(counts)=gsub("[.]","-",colnames(counts))
 
 ```
 
 
-Create gene matrix
 
-```r
-genes_to_use=genes_creation(data, ensembl.dedup)
 
 write.table(obs, "observations.tab", sep = "\t", quote =  FALSE, row.names = FALSE)
- write.table(genes_to_use, "genes.tab", sep = "\t", quote =  FALSE, row.names = FALSE)
- write.table(count, "expression.tab", sep = "\t", quote =  FALSE, row.names = FALSE, col.names = TRUE)
+write.table(genes, "genes.tab", sep = "\t", quote =  FALSE, row.names = FALSE)
+write.table(counts, "expression.tab", sep = "\t", quote =  FALSE, row.names = FALSE, col.names = TRUE)
+
+
  ```
 Zip file together for uploading
  ```r
