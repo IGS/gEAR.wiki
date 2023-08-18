@@ -110,7 +110,6 @@ counts<-t1.m.ann[,-1]
 #if the “-“ is changed to “.” by R, using this script to replace “-“ to “.”
 colnames(counts)=gsub("[.]","-",colnames(counts))
 
-```
 
 
 
