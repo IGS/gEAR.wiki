@@ -12,6 +12,7 @@
 * [RNA-seq comparison tool](https://github.com/IGS/gEAR/wiki#comparison-tool)
 * [Single Cell Workbench](https://github.com/IGS/gEAR/wiki#single-cell-workbench)
 * [Building heatmaps, volcano plots, etc](https://github.com/IGS/gEAR/wiki#multigene-curator)
+* [Transfer learning](https://github.com/IGS/gEAR/wiki#Transfer-learning-with-projectR)
 # Data upload
 * [Data upload overview](https://github.com/IGS/gEAR/blob/main/docs/Documentation/UploadingOverview.md)
 * [Bulk RNAseq data](https://github.com/IGS/gEAR/blob/main/docs/Documentation/UploadingOverview.md#bulk-rnaseq-data)
