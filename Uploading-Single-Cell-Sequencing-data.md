@@ -95,7 +95,7 @@ ensembl.dedup=ensembl[!duplicated(ensembl$gene_symbol),]
 counter=1
 for (i in 1:length(t1.m.ann$ensembl_ID)){
   if (is.na(t1.m.ann$ensembl_ID[i])){
-    t1.m.ann$ensembl_ID[i]=paste0("FAKE",counter)
+    t1.m.ann$ensembl_ID[i]=paste0("PSEUDO",counter)
     counter=counter+1}
 }
 genes<- t1.m.ann[,2:1]
