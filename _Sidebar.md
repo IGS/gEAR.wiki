@@ -14,7 +14,7 @@
 * [Building heatmaps, volcano plots, etc](https://github.com/IGS/gEAR/wiki#multigene-curator)
 * [Transfer learning](https://github.com/IGS/gEAR/wiki#Transfer-learning-with-projectR)
 # Data upload
-* [Data upload overview](https://github.com/IGS/gEAR/blob/main/docs/Documentation/UploadingOverview.md)
+* [Data upload overview](https://github.com/IGS/gEAR/blob/main/docs/wiki/UploadingOverview.md)
 * [Bulk RNAseq data](https://github.com/IGS/gEAR/blob/main/docs/wiki/UploadingOverview.md#bulk-rnaseq-data)
 * [Single Cell data](https://github.com/IGS/gEAR/blob/main/docs/wiki/UploadingOverview.md#single-cell-rnaseq)
 * [Epigenetic data](https://github.com/IGS/gEAR/blob/main/docs/wiki/UploadingOverview.md#epigenetic-data-epiviz)
