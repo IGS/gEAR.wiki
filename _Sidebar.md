@@ -15,9 +15,9 @@
 * [Transfer learning](https://github.com/IGS/gEAR/wiki#Transfer-learning-with-projectR)
 # Data upload
 * [Data upload overview](https://github.com/IGS/gEAR/blob/main/docs/Documentation/UploadingOverview.md)
-* [Bulk RNAseq data](https://github.com/IGS/gEAR/blob/main/docs/Documentation/UploadingOverview.md#bulk-rnaseq-data)
-* [Single Cell data](https://github.com/IGS/gEAR/blob/main/docs/Documentation/UploadingOverview.md#single-cell-rnaseq)
-* [Epigenetic data](https://github.com/IGS/gEAR/blob/main/docs/Documentation/UploadingOverview.md#epigenetic-data-epiviz)
+* [Bulk RNAseq data](https://github.com/IGS/gEAR/blob/main/docs/wiki/UploadingOverview.md#bulk-rnaseq-data)
+* [Single Cell data](https://github.com/IGS/gEAR/blob/main/docs/wiki/UploadingOverview.md#single-cell-rnaseq)
+* [Epigenetic data](https://github.com/IGS/gEAR/blob/main/docs/wiki/UploadingOverview.md#epigenetic-data-epiviz)
 # Data curation
 * [Curation/ single gene plotting](https://github.com/IGS/gEAR/wiki#curate-data-build-plots)
 * [Editing information after upload](https://github.com/IGS/gEAR/wiki#editing-dataset-information-after-upload)
