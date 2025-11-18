@@ -35,7 +35,7 @@ To create an account, click the "Log In" dropdown button at the top right of the
 ## Home page 
 The gEAR homepage ([umgear.org](https://umgear.org/)) has changed to a "My Workspace" Dashboard. Links to the most commonly used tools and utilities on the gEAR. At any time on the site, you can return to the homepage by clicking the gEAR icon in the top left corner. 
  
-<img width="700" alt="Screen Shot 2022-04-25 at 8 35 42 AM" src="https://github.com/IGS/gEAR/blob/documentation/docs/Documentation/Screenshots/ScreenshotDashboard.png">
+<img width="700" alt="Screen Shot 2022-04-25 at 8 35 42 AM" src="https://github.com/IGS/gEAR/blob/documentation/docs/wiki/Screenshots/ScreenshotDashboard.png">
 
 ## Navigation Panel
 There is now a navigation panel on the left hand side of the gEAR.  This navigation panel will follow between pages and allow the user to quickly access different modules within the gEAR.  As a user becomes more familiar with the symbols on the navigation panel, they can choose to minimize the panel to only display the symbols (without any text) by clicking on the arrow in the upper right hand corner of the navigation panel.
@@ -207,7 +207,7 @@ Multigene displays can also be toggled on the results page:
 
 # Upload data
 
-For more information on how to upload different types of data into gEAR, see our [upload documentation](https://github.com/IGS/gEAR/blob/main/docs/Documentation/UploadingOverview.md).
+For more information on how to upload different types of data into gEAR, see our [upload documentation](https://github.com/IGS/gEAR/blob/main/docs/wiki/UploadingOverview.md).
 Currently gEAR supports the upload of:
 * Bulk RNAseq data
 * Single Cell sequencing data
@@ -244,7 +244,7 @@ The dataset information shown in the dataset explore can be edited by the datase
 # Downloading data
 
 Public data in the gEAR platform can be downloaded in two ways:
- * As a bundled file, containing the data files exactly as they were uploaded by the dataset owner. For more information on data formats used during upload, see our upload documentation ([Link](https://github.com/IGS/gEAR/blob/main/docs/Documentation/UploadingOverview.md))
+ * As a bundled file, containing the data files exactly as they were uploaded by the dataset owner. For more information on data formats used during upload, see our upload documentation ([Link](https://github.com/IGS/gEAR/blob/main/docs/wiki/UploadingOverview.md))
  * Via a formatted h5AD file, where each dataset upload is converted into an identical format. For more information on the h5AD file format see ([Link](https://anndata-tutorials.readthedocs.io/en/latest/getting-started.html))
 
 To download a dataset, search a gene in the public dataset collection of interest then use the dropdown menu to select which download option you prefer.
