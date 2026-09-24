@@ -29,7 +29,7 @@ Below is an example observation file.
 * If you have replicate samples, to enable all the functionalities of the statistical tools in gEAR, please include a column with the name 'replicate' and values similar to below. 
     * A column named "replicate", “BioRep”, or “TechRep” is needed for conducting statistic analysis with the comparison tool. The code for adding a replicate column is below, just change the names in the group_by function to match your own column names.
 
-<img width="300" alt="Screen Shot 2022-05-11 at 12 05 58 PM" src="https://user-images.githubusercontent.com/28451557/167896477-a486792d-24a0-4a30-9e18-56a4a41d39a8.png">
+<img width="300" alt="Example observations table with a replicate column" src="https://user-images.githubusercontent.com/28451557/167896477-a486792d-24a0-4a30-9e18-56a4a41d39a8.png">
 
 ```r
 # Adding a replicate column to your dataframe
