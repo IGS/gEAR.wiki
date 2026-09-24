@@ -7,12 +7,14 @@
 * [Viewing dataset information](https://github.com/IGS/gEAR/wiki#viewing-dataset-information)
 * [Dataset panel menu](https://github.com/IGS/gEAR/wiki#dataset-panel-menu)
 * [Dataset Collections](https://github.com/IGS/gEAR/wiki#dataset-collections)
+* [Multiple displays in a collection](https://github.com/IGS/gEAR/wiki#multiple-displays-in-a-collection)
 * [Sharing with others (permalinks)](https://github.com/IGS/gEAR/wiki#sharing-with-others-permalinks)
 * [Spatial displays](https://github.com/IGS/gEAR/wiki#spatial-displays)
 * [Epigenome displays](https://github.com/IGS/gEAR/wiki#epigenome-displays)
 # Analysis tools
 * [Comparison tool](https://github.com/IGS/gEAR/wiki#comparison-tool)
 * [Single Cell Workbench](https://github.com/IGS/gEAR/wiki#single-cell-workbench)
+* [Primary vs. de novo analyses](https://github.com/IGS/gEAR/wiki#primary-vs-de-novo-analyses)
 * [Multigene curator](https://github.com/IGS/gEAR/wiki#multigene-curator)
 * [Projection Tool](https://github.com/IGS/gEAR/wiki#projection-tool)
 * [Gene lists](https://github.com/IGS/gEAR/wiki#gene-lists)
@@ -20,6 +22,9 @@
 # Data curation
 * [Curate data/ build plots](https://github.com/IGS/gEAR/wiki#curate-data-build-plots)
 * [Display types](https://github.com/IGS/gEAR/wiki#display-types)
+* [Static vs. dynamic tSNE/UMAP](https://github.com/IGS/gEAR/wiki#static-vs-dynamic-tsneumap)
+* [SVG (anatomical image) displays](https://github.com/IGS/gEAR/wiki#svg-anatomical-image-displays)
+* [Category colors](https://github.com/IGS/gEAR/wiki#category-colors)
 * [Refining and saving a display](https://github.com/IGS/gEAR/wiki#refining-and-saving-a-display)
 * [Editing dataset information after upload](https://github.com/IGS/gEAR/wiki#editing-dataset-information-after-upload)
 # Data download
