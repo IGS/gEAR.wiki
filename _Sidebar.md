@@ -34,6 +34,7 @@
 # Data upload
 * [Data upload overview](https://github.com/IGS/gEAR/blob/main/docs/wiki/UploadingOverview.md)
 * [Using the Dataset Uploader](https://github.com/IGS/gEAR/blob/main/docs/wiki/UploadingOverview.md#using-the-dataset-uploader)
+* [If processing fails](https://github.com/IGS/gEAR/blob/main/docs/wiki/UploadingOverview.md#if-processing-fails)
 * [Bulk RNAseq data](https://github.com/IGS/gEAR/blob/main/docs/wiki/UploadingOverview.md#bulk-rnaseq-data)
 * [Single Cell data](https://github.com/IGS/gEAR/blob/main/docs/wiki/UploadingOverview.md#single-cell-rnaseq)
 * [Spatial data](https://github.com/IGS/gEAR/blob/main/docs/wiki/UploadingOverview.md#spatial-data)
