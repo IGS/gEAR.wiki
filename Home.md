@@ -260,7 +260,7 @@ The comparison tool ([Link](https://umgear.org/compare_datasets.html)) compares 
 
 Statistical tests need at least two observations (samples or cells) in each condition. Each row of the dataset's observations counts as one observation, so you don't need a column named `replicate`. If a test is selected and either condition has only one observation, the comparison fails with an error instead of drawing the plot. To compare conditions without replicates, set "Select test" to "None": the plot is drawn without p-values.
 
-**Working with genes on the plot:** click and drag on the plot to select genes. The selected genes are listed in a table (gene, Ensembl ID, p-value, fold change). To save them, enter a name under "Enter name of collection", choose a "Collection type" ("Unweighted (saves only selected genes)" or "Weighted (saves all genes from dataset)") and click "Save"; this creates a new gene list. "Download selected" saves the table as a file. Use "Highlight specific genes" to type gene symbols or pick a gene list and mark those genes on the plot (only genes found in the dataset are highlighted); "Clear selection" removes the highlighting.
+**Working with genes on the plot:** click and drag on the plot to select genes. The selected genes are listed in a table (gene, Ensembl ID, p-value, fold change). To save them, enter a name under "Enter name of collection", choose a "Collection type" ("Unweighted (saves only selected genes)", "Weighted (saves only selected genes, with their fold changes)" or "Weighted (saves all genes from dataset)") and click "Save"; this creates a new gene list. "Download selected" saves the table as a file. Use "Highlight specific genes" to type gene symbols or pick a gene list and mark those genes on the plot (only genes found in the dataset are highlighted); "Clear selection" removes the highlighting.
 
 <img width="700" alt="Comparison tool page with dataset, condition and option sections" src="Screenshots/CompareToolDropdownCuration.png">
 
@@ -318,7 +318,7 @@ Genes can either be typed in or chosen from a gene list with the "Use Gene Lists
 5. Select what groups and plot attributes to include.
 Many of these options can be changed on the next page as well.
 6. Create plot.
-After creating the plot, the display can be saved for the dataset ("Save as new display"), or downloaded as an image. Note: if you make a multigene display the default view for a dataset, it will only be used as the default view when "Multi-gene Display" is selected during a search. For volcano and quadrant plots you can also select genes on the plot and save them as a new gene list.
+After creating the plot, the display can be saved for the dataset ("Save as new display"), or downloaded as an image. Note: if you make a multigene display the default view for a dataset, it will only be used as the default view when "Multi-gene Display" is selected during a search. For volcano and quadrant plots you can also select genes on the plot and save them as a new gene list. As in the [Comparison tool](#comparison-tool), you can save the selected genes unweighted or weighted by their fold changes, or save all genes in the plot weighted by their fold changes.
 
 <img width="700" alt="Multi-gene curator with a heatmap display" src="Screenshots/MultiGeneDisplays.png">
 
@@ -371,7 +371,13 @@ For each list you can "View in expression viewer", "View in projection tool", "D
 
 - **From the RNAseq comparison tool:**
 
-In the comparison tool, you can create a new gene list directly from the plotting or statistical results. After making a plot, click and drag to select genes of interest; they appear in the "Selected genes" table. Enter a name, choose "Unweighted (saves only selected genes)" or "Weighted (saves all genes from dataset)" and click "Save" to create the gene list, or click "Download selected" to download the genes as a file.
+In the comparison tool, you can create a new gene list directly from the plotting or statistical results. After making a plot, click and drag to select genes of interest; they appear in the "Selected genes" table. Enter a name, choose a collection type and click "Save" to create the gene list, or click "Download selected" to download the genes as a file.
+
+- **Unweighted (saves only selected genes)**: the selected genes, with no weights.
+- **Weighted (saves only selected genes, with their fold changes)**: the selected genes, each weighted by its fold change.
+- **Weighted (saves all genes from dataset)**: every gene in the comparison, each weighted by its fold change.
+
+The two "selected genes" types are available once genes are selected in the plot.
 
 <img width="700" alt="Selecting genes on the comparison tool plot" src="Screenshots/CompareToolSelectGenes.png">
 
